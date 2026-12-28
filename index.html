@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Quibi: the $1.75 billion quick bite</title>
+<title>Tanishq: the jeweller that had to prove its gold</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf8fd;--card:#fff;--ink:#22102f;--soft:#66556f;--line:#e8ddef;--purple:#2b1055;--onp:#fff;--gold:#ff8fb1;--mark:#ffd9e5;--bad:#b3261e;--good:#1c6b45;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16091f;--card:#221030;--ink:#f4ecf8;--soft:#bda9c9;--line:#3a2449;--purple:#3d1a70;--mark:#6e2744;--bad:#ff8f86;--good:#7fd6a8;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#16091f;--card:#221030;--ink:#f4ecf8;--soft:#bda9c9;--line:#3a2449;--purple:#3d1a70;--mark:#6e2744;--bad:#ff8f86;--good:#7fd6a8;color-scheme:dark}
+:root{--bg:#fdf9f4;--card:#fff;--ink:#2a1214;--soft:#745c5a;--line:#eee0d2;--purple:#6b1d26;--onp:#fff;--gold:#e6c173;--mark:#f8e6b8;--bad:#b3261e;--good:#1c6b45;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0c0e;--card:#281317;--ink:#f8eeea;--soft:#cbb0ac;--line:#47262b;--purple:#7a2430;--mark:#5c4716;--bad:#ff8f86;--good:#7fd6a8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a0c0e;--card:#281317;--ink:#f8eeea;--soft:#cbb0ac;--line:#47262b;--purple:#7a2430;--mark:#5c4716;--bad:#ff8f86;--good:#7fd6a8;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
 h1,h2,h3,.num{font-family:Fraunces,Georgia,serif;line-height:1.15;text-wrap:balance}
@@ -26,40 +26,49 @@ h1{font-size:36px;margin:8px 0 14px}
 .meta{font-size:14px;opacity:.85}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
 .stats div{border:1px solid #ffffff40;border-radius:12px;padding:10px}
-.stats .num{font-size:26px;color:var(--gold);display:block}
+.stats .num{font-size:clamp(18px,5.4vw,26px);color:var(--gold);display:block}
 .stats span{font-size:12px;line-height:1.35;display:block}
 nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:9px 14px}
 nav a{white-space:nowrap;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:4px 13px;font-size:14px;font-weight:600}
 </style>
 <header><div class="head">
-<div class="tag">Tech &amp; startups · United States · 2020 · Failure</div>
-<h1>$1.75 billion for a show you watch in a queue</h1>
-<p>Quibi had Hollywood's money, famous bosses and big stars. It lasted about six months.</p>
-<div class="meta">About 10 minutes</div>
+<div class="tag">Retail &amp; jewellery · India · 1994 to today · Comeback</div>
+<h1>Tanishq: the jeweller that had to prove its gold</h1>
+<p>A Tata-backed brand lost money for years because shoppers trusted their family jeweller more. Then it gave them a way to check.</p>
+<div class="meta">About 10 to 12 minutes</div>
 <div class="stats">
-<div><span class="num">$1.75B</span><span>raised from investors</span></div>
-<div><span class="num">6 mo</span><span>from launch to shutdown news</span></div>
-<div><span class="num">~500K</span><span>subscribers at the end, against a 7.4M first-year plan</span></div>
+<div><span class="num">₹150 cr</span><span>reported losses over the hard early years</span></div>
+<div><span class="num">₹560 cr</span><span>turnover, and profitable, by 2003</span></div>
+<div><span class="num">₹67.6k cr</span><span>Titan's jewellery revenue in FY26, without bullion</span></div>
 </div>
 </div></header>
-<nav aria-label="Sections"><a href="#story">Story</a><a href="#decide">You decide</a><a href="#moves">The moves</a><a href="#timeline">Timeline</a><a href="#lens">The job</a><a href="#lessons">Lessons</a><a href="#recap">Recap</a></nav>
+<nav aria-label="Sections"><a href="#story">Story</a><a href="#decide">You decide</a><a href="#moves">The moves</a><a href="#timeline">Timeline</a><a href="#lens">Trust gap</a><a href="#lessons">Lessons</a><a href="#recap">Recap</a></nav>
 
 <section id="story">
 
-<h2>The dream team</h2>
-<p>Jeffrey Katzenberg had run Disney's film studio and co-founded DreamWorks. Meg Whitman had led eBay and Hewlett-Packard. In 2018 they set up a company in Los Angeles called NewTV, soon renamed <strong>Quibi</strong>, short for "quick bites".</p>
-<p>The idea sounded simple. People carry a screen everywhere and have spare minutes all day: on the train, in a coffee line, before a meeting. Free video filled those minutes with amateur clips. Quibi would fill them with <mark>Hollywood-quality shows cut into chapters of under 10 minutes</mark>.</p>
-<p>It would be a paid app built only for the phone. It had a feature called <strong>Turnstyle</strong>: turn the phone upright or sideways and the video reframed itself, with no black bars.</p>
-<h3>The money</h3>
-<p>Investors believed. Disney, NBCUniversal, Sony Pictures, WarnerMedia, Viacom and others put money in. The total reached <mark>$1.75 billion</mark>: about $1 billion in 2018, then $750 million more in 2020. Advertisers believed too, and the $150 million of first-year ad space was sold out before the app existed.</p>
-<p>Quibi spent like a studio. It planned to pay <strong>up to $100,000 per minute</strong> of programming, which is about $6 million an hour. More than $1 billion went into first-year content: over 175 shows and about 8,500 short episodes.</p>
-<h3>April 2020</h3>
-<p>The app launched on 6 April 2020 at <strong>$4.99 a month with ads, or $7.99 without</strong>, after a 90-day free trial.</p>
-<p>The timing could hardly have been stranger. COVID-19 lockdowns had just emptied trains, offices and coffee lines. The <mark>spare minutes on the go, the whole reason for the app, had largely vanished</mark>. People were at home, near a television, and Quibi could not be played on one.</p>
-<p>There were about 300,000 downloads on day one. Disney+ had managed around 4 million on its first day a few months earlier, with a famous library behind it. Within a month Quibi had slid far down the App Store charts.</p>
-<h3>The friction piled up</h3>
-<p>Quibi's shows were new, so nobody arrived already loving them. There was no TV app at launch, and viewers could not easily take screenshots and share a funny moment, which is how many shows spread. Meanwhile TikTok and YouTube gave endless short video for free, and Netflix gave long shows for a subscription people already paid.</p>
-<p>A legal fight added noise. Quibi and a company called Eko sued each other in March 2020 over who owned the Turnstyle technology.</p>
+<h2>A watch company buys into gold</h2>
+<p><strong>Titan</strong> was the Tata group's watch maker, set up in the 1980s with the Tamil Nadu government's industrial arm. By the mid-1990s it was a big name in Indian watches. Its first managing director, <strong>Xerxes Desai</strong>, then pushed into something far older: jewellery.</p>
+<p>The first plan looked outward. Making jewellery for Europe and the US could <mark>earn foreign currency</mark>, which India badly needed around 1990. It disappointed. Foreign jewellers mostly wanted a supplier to make their designs, which paid little. So Titan turned the brand towards Indian shoppers.</p>
+<p>The name joins <em>tan</em> (body) and <em>nishk</em> (a gold ornament). The first showroom opened on Cathedral Road, <strong>Chennai, in 1996</strong>, and is described as the start of India's first jewellery retail chain.</p>
+
+<h2>Why shoppers stayed away</h2>
+<p>A chain of bright showrooms from a trusted group sounds like an easy win. It was not.</p>
+<h3>The wrong gold</h3>
+<p>Early Tanishq jewellery was largely <strong>18 carat</strong>. That is 75% pure gold, harder than 22 carat and good for fine designs and diamonds. But many Indian families buy jewellery as <mark>savings they can wear</mark>, and 22 carat (about 92% pure) was what they expected.</p>
+<h3>The wrong feel</h3>
+<p>The brand was seen as expensive and Western, with a narrow range that leaned on diamonds. A wedding buyer wants heavy, familiar, local designs.</p>
+<h3>The family jeweller</h3>
+<p>Most important, families already had a jeweller, often for generations. He knew their names, took old gold back and gave credit. A new showroom had a logo and a promise, but no history with them.</p>
+<h3>The bill</h3>
+<p>The business lost money quarter after quarter. By one retelling, in 1998 it had 14 stores in 12 cities and was losing almost as much as it sold. Later accounts put the accumulated losses at about <mark>₹150 crore</mark>. Inside Titan, people asked openly whether to shut it.</p>
+
+<h2>The problem nobody could see</h2>
+<p>Gold has an awkward feature: <strong>you cannot tell its purity by looking</strong>. A bangle sold as 22 carat might be far less. The buyer usually found out only when selling or melting it, if ever. This practice is called <em>under-caratage</em>.</p>
+<p>This meant Tanishq's honest gold looked just like anyone's gold, but could cost more. Being honest was worth nothing to a shopper who could not see the difference.</p>
+<p>A team working under Titan manager <strong>Vasant Nangia</strong> found a tool: a machine that uses X-rays to read the metal content of an item in a few minutes, <mark>without melting or damaging it</mark>. It was not cheap (accounts put it at about ₹10 lakh or more). Tanishq named it the <strong>Karatmeter</strong> and placed it in its stores.</p>
+<p>Then came the bold part. Anyone could bring in <em>any</em> jewellery, bought anywhere, and test it free. An early print campaign, tried in Indore in 1998, warned of a "thief in the family": the trusted family jeweller. As the story is told, one of the first visitors brought bangles from her own jeweller, and they read <strong>13 carat</strong>. News travelled fast. Local jewellers were furious, and crowds kept coming.</p>
+<h3>But a test is not a sale</h3>
+<p>Finding out your gold is impure is upsetting. It does not by itself make you buy from the messenger. One account says sales stayed flat at first, because the campaign showed the problem without solving it. That set up the next decision, which is yours.</p>
 </section>
 
 <section id="decide">
@@ -70,90 +79,106 @@ nav a{white-space:nowrap;text-decoration:none;color:var(--ink);border:1px solid 
 #verdict:empty{display:none}
 </style>
 <h2>Your call</h2>
-<p>You run Quibi. It is late April 2020. Lockdowns have removed the commute, downloads are sliding, and the free trials start ending in July. You still have a lot of money in the bank. <strong>What do you do first?</strong></p>
-<button class="opt" id="a" aria-pressed="false">A. Stay the course: the commute will return, so market harder</button>
-<button class="opt" id="b" aria-pressed="false">B. Meet people at home: TV apps, easy sharing and a free tier, fast</button>
-<button class="opt" id="c" aria-pressed="false">C. Freeze big spending, shrink, and test what viewers will actually pay for</button>
+<p>You run Tanishq around the turn of the century. The Karatmeter has shown many shoppers that their old jewellery is less pure than they believed. They are upset, but most still are not buying, and the losses have piled up. <strong>What do you do?</strong></p>
+<button class="opt" id="a" aria-pressed="false">A. Hit harder: more ads exposing local jewellers</button>
+<button class="opt" id="b" aria-pressed="false">B. Offer a way out: swap impure old gold for 22 carat</button>
+<button class="opt" id="c" aria-pressed="false">C. Cut the losses: close the stores and stick to watches</button>
 <p id="verdict" aria-live="polite"></p>
 </section>
 
 <section id="moves">
 <style>.move{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}.move h3{margin-top:0}.move p:last-child{margin:0}.why{color:var(--soft);font-size:15px}</style>
-<h2>What Quibi did</h2>
-<p>The company mostly chose to <mark>patch the product while keeping the big plan</mark>.</p>
-<div class="move"><h3>1. Added the television, late</h3>
-<p>Whitman said TV viewing had always been planned and would be brought forward. Phone-to-TV casting came first. Apps for Apple TV, Amazon Fire TV and Google TV arrived only in <strong>October 2020</strong>, the month the company announced it was closing.</p>
-<p class="why">Why it mattered: the fix was right, but the trial users had long since decided.</p></div>
-<div class="move"><h3>2. Loosened the walls</h3>
-<p>Quibi built its own screenshot function so people could share moments, and in August offered a free, ad-supported version in Australia and New Zealand.</p>
-<p class="why">Why it mattered: it admitted that paying and not sharing were barriers. These steps were small beside the problem.</p></div>
-<div class="move"><h3>3. Trimmed, then looked for a buyer</h3>
-<p>In June senior executives were asked to take a 10% pay cut. Later the company tried to find a buyer. Big media and tech firms were reportedly approached, and no sale happened.</p>
-<p class="why">Why it mattered: the shows were the main asset, and a subscription app with few subscribers was hard to sell.</p></div>
+<h2>What Tanishq did</h2>
+<p>It stopped asking Indians to change and <mark>changed to fit them, while keeping its one big difference: proof</mark>.</p>
+<div class="move"><h3>1. Moved to 22 carat</h3>
+<p>The stores shifted to the gold buyers actually wanted, and widened the range towards Indian and wedding styles.</p>
+<p class="why">Why it mattered: no amount of advertising sells a product people did not ask for.</p></div>
+<div class="move"><h3>2. Made purity visible</h3>
+<p>The Karatmeter turned "trust us" into "see for yourself", in front of the customer.</p>
+<p class="why">Why it mattered: the brand's honesty finally became something a shopper could check.</p></div>
+<div class="move"><h3>3. Turned bad news into a sale</h3>
+<p>Under an "impure to pure" exchange, a customer with gold between 19 and 22 carats could swap it for new 22 carat jewellery and pay mainly the making charges. Below 19 carats, they also paid the difference.</p>
+<p class="why">Why it mattered: it gave people a next step, and it brought their old gold, their biggest store of wealth, through Tanishq's door.</p></div>
+<div class="move"><h3>4. Asked for more time</h3>
+<p>The consultancy McKinsey posed the blunt question: why should the jewellery business not be shut down? At a review led by <strong>Ratan Tata</strong> in 2002, the jewellery chief, <strong>Jacob Kurien</strong>, argued for patience. Tata agreed.</p>
+<p class="why">Why it mattered: a fix for trust works slowly. A parent with patience was part of the strategy.</p></div>
+<h3>What the exchange really cost</h3>
+<p>Here is a simple illustration, assuming you swap the same weight. A 10 gram bangle of 19 carat gold holds about <strong>7.9 grams</strong> of pure gold. A 10 gram bangle of 22 carat holds about <strong>9.2 grams</strong>. If the customer pays only the making charge, the store is giving up roughly <mark>1.25 grams of pure gold</mark> on that swap.</p>
+<p>So the offer was not free marketing. It was a price paid to win a first purchase from someone who had always gone elsewhere. That can make sense in jewellery, where one family may return for weddings, festivals and births over many years. It would make far less sense if the customer took the bargain and never came back.</p>
+<p class="why">A test to run before copying it: what does one new customer cost you, what do they spend over several years, and how many actually return?</p>
 <h3>Did it work?</h3>
-<p>No. An outside estimate from Sensor Tower said only about <strong>8%</strong> of early free users turned into payers. Another firm, Antenna, put it at 27%, and Quibi disputed the figures. Either way, growth was far too slow. By June the company was on track for about 2 million subscribers in year one, not the <mark>7.4 million it had projected</mark>.</p>
-<p>There were bright spots. Quibi earned 10 Emmy nominations and won two, for the drama <em>#FreeRayshawn</em>. Good work did not save the business.</p>
-<h3>The end</h3>
-<p>On <mark>21 October 2020</mark> Katzenberg and Whitman announced they were winding Quibi down. "Our failure was not for lack of trying," they wrote, and offered "a profound apology". They pointed to two likely causes: <strong>the idea was not strong enough to justify a separate service, or the timing was wrong</strong>. Perhaps both.</p>
-<p>They chose to stop while there was still cash to hand back, reportedly about $350 million. Streaming ended around 1 December. In January 2021 Roku bought the content library, reportedly for less than $100 million, and began showing the programmes free with ads.</p>
+<p>Yes. By 2003, when Kurien left, turnover had reached <mark>₹560 crore and the business was profitable</mark>. By then Tanishq was counted among India's top five retailers and brought in about 40% of Titan's revenue.</p>
+<p>Accounts differ on the exact turning point. One says sales had already reached ₹125 crore with a profit around 1999 to 2000, while others describe losses continuing until about 2002. They agree on the shape: several painful years, then a clear recovery.</p>
+<h3>Why could local jewellers not simply copy it?</h3>
+<p>Buying a testing machine was possible for others too. The harder part was being glad to use it. A jeweller whose older pieces were below the stated purity had a reason to keep the machine away: every test could expose a past sale. Tanishq, selling its own certified gold, had something to gain from each test. <mark>A proof is most powerful when your rival cannot comfortably offer it.</mark></p>
+<p>That advantage fades as standards spread. India has since made hallmarking of gold jewellery compulsory in a growing list of districts, so a purity stamp is now something buyers can expect from many shops. A brand then has to earn its place on design, service and exchange terms as well.</p>
+<h3>Where it is now</h3>
+<p>Jewellery has long since overtaken watches inside Titan. In the year to March 2026, Titan's jewellery business (Tanishq and its sister brands) earned <mark>₹67,602 crore, up 34%</mark>, leaving out bullion sales. The total company figure on the same basis was ₹76,078 crore. Rising gold prices lift rupee sales, so not all of that growth is extra jewellery sold.</p>
+<p>The family has grown too. Titan bought into online jeweller CaratLane in 2016, and Tanishq has opened stores in the Gulf, the United States and Singapore.</p>
+<h3>Not the only reason</h3>
+<p>The Karatmeter makes a neat story, but it did not work alone. The switch to 22 carat, better designs, the Tata name, retail know-how from watches and years of funding all played a part. And not everything travelled: Tanishq's first US stores, opened in the late 2000s, closed after a few years.</p>
 </section>
 
 <section id="timeline">
 <style>.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--line)}.tl li{position:relative;padding:0 0 18px 8px}.tl li::before{content:"";position:absolute;left:-26px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bad)}.tl li.up::before{background:var(--good)}.tl b{display:block}</style>
 <h2>Timeline</h2>
 <ul class="tl">
-<li class="up"><b>August 2018</b>Katzenberg and Whitman set up NewTV, soon renamed Quibi.</li>
-<li class="up"><b>2018 to early 2020</b>$1.75 billion is raised.</li>
-<li><b>March 2020</b>Legal fight with Eko over the Turnstyle technology begins.</li>
-<li><b>6 April 2020</b>Launch, during COVID-19 lockdowns.</li>
-<li><b>June 2020</b>Subscriber growth falls well short; executive pay cuts.</li>
-<li><b>July 2020</b>First free trials run out; estimates show weak conversion.</li>
-<li class="up"><b>September 2020</b>Two Emmy wins.</li>
-<li><b>21 October 2020</b>Shutdown announced.</li>
-<li><b>December 2020</b>Streaming ends.</li>
-<li><b>January 2021</b>Roku buys the shows.</li>
+<li class="up"><b>About 1990</b>Titan plans jewellery, first with exports in mind.</li>
+<li class="up"><b>1994</b>Tanishq brand and production get going.</li>
+<li class="up"><b>1996</b>First store opens in Chennai.</li>
+<li><b>Late 1990s</b>Heavy losses; 18 carat and a Western image fail to win buyers.</li>
+<li class="up"><b>1998</b>Karatmeter campaign is tried in Indore.</li>
+<li><b>2002</b>McKinsey review; Ratan Tata backs keeping the business.</li>
+<li class="up"><b>2003</b>₹560 crore turnover and profitable.</li>
+<li class="up"><b>2016</b>Titan buys into CaratLane.</li>
+<li class="up"><b>2020</b>First Dubai store.</li>
+<li class="up"><b>FY26</b>Jewellery revenue of ₹67,602 crore, without bullion.</li>
 </ul>
 </section>
 
 <section id="lens">
 <style>.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:12px;font-size:15px;line-height:1.45}.grid b{display:block;font-size:17px}</style>
-<h2>What job was it hired for?</h2>
-<p>The <strong>Jobs to be Done</strong> idea says people "hire" a product to get something done. The real rivals are whatever else they could hire for the same job.</p>
+<h2>Closing the trust gap</h2>
+<p>Economists call it <strong>information asymmetry</strong>: the seller knows the quality and the buyer does not. George Akerlof's famous "market for lemons" used second-hand cars to show that when buyers cannot tell good from bad, honest sellers struggle. Gold had the same trap.</p>
 <div class="grid">
-<div><b>The job</b>"Fill a few spare minutes with something fun."</div>
-<div><b>Already hired</b>TikTok, YouTube, games, chats and feeds, mostly free.</div>
-<div><b>Quibi's pitch</b>Polished, paid shows in short chapters, on the phone only.</div>
-<div><b>The gap</b>Polish alone was a weak reason to switch and pay. In lockdown the job itself also changed to "fill a long evening at home".</div>
+<div><b>Hidden fact</b>How pure the gold really is.</div>
+<div><b>Old shortcut</b>Trust the family jeweller and do not ask.</div>
+<div><b>Proof</b>A Karatmeter test the buyer can watch.</div>
+<div><b>Safe next step</b>Exchange old gold, so learning the truth does not mean being stuck with it.</div>
 </div>
+<h3>Use it anywhere</h3>
+<p>Ask four questions of any new product: What can the customer not see? What do they rely on today? How can they check for themselves? What can they do once they have checked? Used cars with inspection reports and food with lab results face the same test.</p>
 </section>
 
 <section id="lessons">
 <style>.lessons{padding:0;margin:0;list-style:none;counter-reset:l}.lessons li{counter-increment:l;display:flex;gap:12px;margin-bottom:14px}.lessons li::before{content:counter(l);font:800 24px/1.2 Fraunces,Georgia,serif;color:var(--soft)}</style>
 <h2>What to take away</h2>
 <ol class="lessons">
-<li><div><strong>Test demand before you build big.</strong> A billion dollars of content is a costly way to learn whether people want the format.</div></li>
-<li><div><strong>Free is a rival.</strong> To charge for something, be clearly better at the job, not only more expensive to make.</div></li>
-<li><div><strong>Don't depend on one habit.</strong> Quibi was designed around life on the move, and then life stopped moving.</div></li>
-<li><div><strong>Let customers spread it.</strong> Blocking easy sharing and big screens cut off free word of mouth.</div></li>
-<li><div><strong>Stars and money open doors, not wallets.</strong> Viewers judge what is on the screen and what it costs them.</div></li>
+<li><div><strong>Respect what the product means to people.</strong> Gold was savings as much as style, so 18 carat was a poor fit.</div></li>
+<li><div><strong>Show, don't promise.</strong> A test in front of the buyer beats a claim in an advert.</div></li>
+<li><div><strong>Solve the problem you expose.</strong> The exchange offer gave worried customers somewhere to go.</div></li>
+<li><div><strong>Adapt the product, keep the principle.</strong> Designs and carats changed; the promise of purity did not.</div></li>
+<li><div><strong>Patience needs a reason.</strong> Keep funding a loss only when you can name what will change and check that it does.</div></li>
 </ol>
 <h3>Think about it</h3>
-<p>Short drama apps have since asked people to pay for bite-sized stories. What would you check to see whether they are doing a different job from Quibi?</p>
+<p>Which thing you buy today depends on trust you cannot check? What would its Karatmeter look like?</p>
 </section>
 
 <section id="recap">
 <style>.recap{background:var(--purple);color:var(--onp);border-radius:18px;padding:20px;font-size:18px}.recap p{margin:0}.src{font-size:14px;color:var(--soft);padding:22px 0 40px}.src a{color:inherit}</style>
 <h2>Say it in 30 seconds</h2>
-<div class="recap"><p>"Quibi raised $1.75 billion to sell Hollywood shows in under-10-minute bites on phones. It launched in April 2020, just as lockdowns ended the commute, with no TV app and free rivals everywhere. Too few people paid, and about six months later it announced it was closing. Lesson: prove people want it before you spend like they do."</p></div>
+<div class="recap"><p>"Titan's Tanishq lost money for years: it sold 18 carat gold to people who wanted 22, and they trusted their family jeweller. It switched to 22 carat, let anyone test purity on a Karatmeter and offered to exchange impure gold. Ratan Tata backed it through a 2002 review, and it was profitable by 2003. Lesson: make trust something customers can see."</p></div>
 <div class="src">Sources:
-<a href="https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi">TechCrunch</a> ·
-<a href="https://fortune.com/2020/10/21/quibi-calls-quits-our-failure-was-not-for-lack-of-trying/">Fortune</a> ·
-<a href="https://www.yahoo.com/news/ill-fated-startup-quibi-went-155213190.html">Business Insider via Yahoo</a> ·
-<a href="https://en.wikipedia.org/wiki/Quibi">Wikipedia</a></div>
-<p class="src" id="covered">Cases so far: Cadbury India (2003 worm crisis); Quibi (2020 shutdown)</p>
+<a href="https://www.forbesindia.com/article/big-bet/titan-the-golden-cage/15412/1">Forbes India</a> ·
+<a href="https://www.brand-building.com/a-meter-can-change-a-lifelong-habit/">Brand Building</a> ·
+<a href="https://www.simplanations.in/p/snap-9-how-karatmeters-gave-a-new">Simplanations</a> ·
+<a href="https://www.india.com/business/how-one-decision-by-ratan-tata-turned-failed-business-of-tanishq-into-most-profitable-business-for-7322986/">India.com</a> ·
+<a href="https://en.wikipedia.org/wiki/Tanishq">Wikipedia</a> ·
+<a href="https://www.titancompany.in/sites/default/files/2026-05/Q4FY26%20Earnings%20Presentation%20-%20Uploaded.pdf">Titan FY26 results</a></div>
+<p class="src" id="covered">Cases so far: Cadbury India (2003 worm crisis); Quibi (2020 shutdown); Tanishq (trust turnaround)</p>
 </section>
 <script>
-const say={a:"Tempting, because the plan is already paid for. But nobody knows when commuting returns, and trial users will decide before then.",b:"Closest to what was needed, and Quibi did move part of the way. It was slow, and it still would not prove people wanted to pay for these shows.",c:"The hardest choice for a company that raised this much. It keeps cash and time to find out whether the idea works. Quibi largely kept the big plan."};
+const say={a:"It gets attention, but fear alone does not sell. People learn something is wrong and still have no reason to walk to your counter.",b:"This is what Tanishq did. An exchange offer turned a shock into a next step, alongside the move to 22 carat.",c:"A fair choice on the numbers, and it was seriously asked. Titan would have given up what became by far its biggest business."};
 document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
 document.querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed',o===b));
 document.getElementById('verdict').textContent=say[b.id];}));
